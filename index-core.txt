@@ -417,9 +417,9 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
       <div class="shell hero-inner">
         <div class="hero-copy">
           <p class="higher-academy-label">Khaemenes Academy</p>
-          <h1 id="higherHeroTitle">Higher Learning</h1>
-          <p class="tag">Collegiate Campus · Undergraduate · Advanced · Research</p>
-          <p class="lead">A scholarly higher-learning campus connecting rigorous coursework, research, career development, professional tools, and independent study in one organized academic environment.</p>
+          <h1 id="higherHeroTitle" data-i18n-public data-i18n-domain="education">Higher Learning</h1>
+          <p class="tag" data-i18n-public data-i18n-domain="education">Collegiate Campus · Undergraduate · Advanced · Research</p>
+          <p class="lead" data-i18n-public data-i18n-domain="education">A scholarly higher-learning campus connecting rigorous coursework, research, career development, professional tools, and independent study in one organized academic environment.</p>
           <nav class="actions higher-access-actions" aria-label="Higher Learning access">
             <a class="btn btn-primary" href="https://vervenveda.com/Khaemenes_Academy.github.io/student/">Learner Profile</a>
             <a class="btn" href="https://vervenveda.com/Khaemenes_Academy.github.io/family/">Parent Profile</a>
@@ -432,15 +432,15 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
     <section class="section section-light higher-about" id="campus-tour" aria-labelledby="aboutHigherTitle">
       <div class="section-inner">
         <div class="heading">
-          <p class="kicker">About Higher Learning</p>
-          <h2 id="aboutHigherTitle">Advanced study with clear academic pathways.</h2>
+          <p class="kicker" data-i18n-public data-i18n-domain="education">About Higher Learning</p>
+          <h2 id="aboutHigherTitle" data-i18n-public data-i18n-domain="education">Advanced study with clear academic pathways.</h2>
           <p>Khaemenes Higher Learning brings collegiate coursework, research preparation, professional development, learner-scoped academic preferences, and connected Academy resources into one organized campus.</p>
         </div>
         <div class="higher-feature-grid" aria-label="Higher Learning features">
-          <article class="higher-feature-card"><span>01</span><h3>Collegiate Study</h3><p>Undergraduate, advanced, interdisciplinary, and continuing-learning pathways organized by department and field.</p></article>
-          <article class="higher-feature-card"><span>02</span><h3>Research & Evidence</h3><p>Source work, inquiry, proof, academic language, laboratory study, and evidence-centered scholarship.</p></article>
-          <article class="higher-feature-card"><span>03</span><h3>Career Development</h3><p>Career assessment, professional skills, mentoring, portfolios, and practical tools connect study to meaningful work.</p></article>
-          <article class="higher-feature-card"><span>04</span><h3>Scholar Continuity</h3><p>Academy learner identity stays authoritative while Higher Learning keeps only learner-scoped study preferences, pins, and evidence.</p></article>
+          <article class="higher-feature-card"><span>01</span><h3 data-i18n-public data-i18n-domain="education">Collegiate Study</h3><p data-i18n-public data-i18n-domain="education">Undergraduate, advanced, interdisciplinary, and continuing-learning pathways organized by department and field.</p></article>
+          <article class="higher-feature-card"><span>02</span><h3 data-i18n-public data-i18n-domain="education">Research & Evidence</h3><p data-i18n-public data-i18n-domain="education">Source work, inquiry, proof, academic language, laboratory study, and evidence-centered scholarship.</p></article>
+          <article class="higher-feature-card"><span>03</span><h3 data-i18n-public data-i18n-domain="education">Career Development</h3><p>Career assessment, professional skills, mentoring, portfolios, and practical tools connect study to meaningful work.</p></article>
+          <article class="higher-feature-card"><span>04</span><h3 data-i18n-public data-i18n-domain="education">Scholar Continuity</h3><p>Academy learner identity stays authoritative while Higher Learning keeps only learner-scoped study preferences, pins, and evidence.</p></article>
         </div>
       </div>
     </section>
@@ -448,34 +448,34 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
     <section class="section section-light" id="career">
       <div class="section-inner">
         <div class="heading">
-          <p class="kicker">Collegiate Campus · Career</p>
-          <h2>Career &amp; Professional Development</h2>
+          <p class="kicker" data-i18n-public data-i18n-domain="education">Collegiate Campus · Career</p>
+          <h2 data-i18n-public data-i18n-domain="education">Career &amp; Professional Development</h2>
           <p>Connect advanced study to meaningful work through career assessment, mentoring, professional preparation, and practical skills resources.</p>
         </div>
         <div class="career-gateway-grid">
           <article class="career-gateway-card primary">
             <span class="career-gateway-mark">CP</span>
-            <h3>Khaemenes Career Portal</h3>
+            <h3 data-i18n-public data-i18n-domain="education">Khaemenes Career Portal</h3>
             <p>Assess direction, understand pathway evidence, explore career possibilities, complete mentor review, and discover relevant tools and skill-building resources without leaving the Career environment.</p>
             <div class="career-feature-list" aria-label="Career Portal features">
               <span class="career-feature">300-question optimized assessment</span>
-              <span class="career-feature">Career Mentor Hub</span>
-              <span class="career-feature">Career Star reflection</span>
-              <span class="career-feature">Dynamic Career Directory AGI</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">Career Mentor Hub</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">Career Star reflection</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">Dynamic Career Directory AGI</span>
             </div>
-            <a class="btn btn-bronze" href="./Career/index.html">Enter Career Portal</a>
+            <a class="btn btn-bronze" href="./Career/index.html" data-i18n-public data-i18n-domain="navigation">Enter Career Portal</a>
           </article>
           <article class="career-gateway-card">
             <span class="career-gateway-mark">PR</span>
-            <h3>Professional Skills Network</h3>
-            <p>Build practical evidence through writing, research, business, finance, coding, design, logic, strategy, and portfolio-ready work. ProResources and the Career Directory surface eligible ecosystem tools as the network grows.</p>
+            <h3 data-i18n-public data-i18n-domain="education">Professional Skills Network</h3>
+            <p data-i18n-public data-i18n-domain="education">Build practical evidence through writing, research, business, finance, coding, design, logic, strategy, and portfolio-ready work. ProResources and the Career Directory surface eligible ecosystem tools as the network grows.</p>
             <div class="career-feature-list" aria-label="Professional skills examples">
-              <span class="career-feature">PROSE professional templates</span>
-              <span class="career-feature">OHMIC CAD & design</span>
-              <span class="career-feature">Research & evidence tools</span>
-              <span class="career-feature">Workplace & business skills</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">PROSE professional templates</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">OHMIC CAD & design</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">Research & evidence tools</span>
+              <span class="career-feature" data-i18n-public data-i18n-domain="education">Workplace & business skills</span>
             </div>
-            <a class="btn btn-primary" href="https://vervenveda.com/proresource_hub.github.io/">Open ProResources</a>
+            <a class="btn btn-primary" href="https://vervenveda.com/proresource_hub.github.io/" data-i18n-public data-i18n-domain="navigation">Open ProResources</a>
           </article>
         </div>
       </div>
@@ -552,9 +552,9 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
     <section class="section" id="departments">
       <div class="section-inner">
         <div class="heading">
-          <p class="kicker">Collegiate Curriculum</p>
-          <h2>Academic Departments</h2>
-          <p>Explore a complete collegiate curriculum: active departments offer live study, developing departments connect established foundations, and roadmap departments identify future pathways.</p>
+          <p class="kicker" data-i18n-public data-i18n-domain="education">Collegiate Curriculum</p>
+          <h2 data-i18n-public data-i18n-domain="education">Academic Departments</h2>
+          <p data-i18n-public data-i18n-domain="education">Explore a complete collegiate curriculum: active departments offer live study, developing departments connect established foundations, and roadmap departments identify future pathways.</p>
         </div>
         <div class="department-grid" id="departmentGrid"></div>
       </div>
@@ -563,15 +563,15 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
     <section class="section section-light" id="pathways">
       <div class="section-inner">
         <div class="heading">
-          <p class="kicker">Flexible Study Routes</p>
-          <h2>Academic Pathways</h2>
+          <p class="kicker" data-i18n-public data-i18n-domain="education">Flexible Study Routes</p>
+          <h2 data-i18n-public data-i18n-domain="education">Academic Pathways</h2>
           <p>Study deeply at your own level through collegiate foundations, specialized disciplines, research preparation, or continuing education with rigorous course records.</p>
         </div>
         <div class="pathway-grid">
-          <article class="pathway-card"><span class="department-number">01</span><h3>Undergraduate Foundations</h3><p>Build the conceptual and technical groundwork required for sustained college-level study.</p><ul><li>Prerequisite diagnostics</li><li>Complete core sequences</li><li>Projects and examinations</li></ul></article>
-          <article class="pathway-card"><span class="department-number">02</span><h3>Major & Concentration</h3><p>Develop depth inside a field through connected intermediate and advanced courses.</p><ul><li>Department sequences</li><li>Portfolio evidence</li><li>Applied investigations</li></ul></article>
-          <article class="pathway-card"><span class="department-number">03</span><h3>Advanced & Research</h3><p>Move from computation and survey work toward proof, research, synthesis, and independent inquiry.</p><ul><li>Research / Graduate pathways</li><li>Capstone work</li><li>Oral defense and scholarly writing</li></ul></article>
-          <article class="pathway-card"><span class="department-number">04</span><h3>Professional & Lifelong Study</h3><p>Use collegiate learning for professional growth, technical fluency, creative practice, or independent scholarship.</p><ul><li>Career assessment & mentor guidance</li><li>Professional tools & portfolio evidence</li><li>Self-directed study plans</li></ul><a class="pathway-action" href="./Career/index.html">Open Career Portal</a></article>
+          <article class="pathway-card"><span class="department-number">01</span><h3 data-i18n-public data-i18n-domain="education">Undergraduate Foundations</h3><p data-i18n-public data-i18n-domain="education">Build the conceptual and technical groundwork required for sustained college-level study.</p><ul><li data-i18n-public data-i18n-domain="education">Prerequisite diagnostics</li><li data-i18n-public data-i18n-domain="education">Complete core sequences</li><li data-i18n-public data-i18n-domain="education">Projects and examinations</li></ul></article>
+          <article class="pathway-card"><span class="department-number">02</span><h3 data-i18n-public data-i18n-domain="education">Major & Concentration</h3><p data-i18n-public data-i18n-domain="education">Develop depth inside a field through connected intermediate and advanced courses.</p><ul><li data-i18n-public data-i18n-domain="education">Department sequences</li><li data-i18n-public data-i18n-domain="education">Portfolio evidence</li><li data-i18n-public data-i18n-domain="education">Applied investigations</li></ul></article>
+          <article class="pathway-card"><span class="department-number">03</span><h3 data-i18n-public data-i18n-domain="education">Advanced & Research</h3><p data-i18n-public data-i18n-domain="education">Move from computation and survey work toward proof, research, synthesis, and independent inquiry.</p><ul><li data-i18n-public data-i18n-domain="education">Research / Graduate pathways</li><li data-i18n-public data-i18n-domain="education">Capstone work</li><li data-i18n-public data-i18n-domain="education">Oral defense and scholarly writing</li></ul></article>
+          <article class="pathway-card"><span class="department-number">04</span><h3 data-i18n-public data-i18n-domain="education">Professional & Lifelong Study</h3><p data-i18n-public data-i18n-domain="education">Use collegiate learning for professional growth, technical fluency, creative practice, or independent scholarship.</p><ul><li>Career assessment & mentor guidance</li><li data-i18n-public data-i18n-domain="education">Professional tools & portfolio evidence</li><li data-i18n-public data-i18n-domain="education">Self-directed study plans</li></ul><a class="pathway-action" href="./Career/index.html" data-i18n-public data-i18n-domain="navigation">Open Career Portal</a></article>
         </div>
       </div>
     </section>
@@ -602,27 +602,27 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
     <section class="section section-dark" id="network">
       <div class="section-inner">
         <div class="heading">
-          <p class="kicker">Academy Network</p>
-          <h2>Connected Learning Halls</h2>
-          <p>One campus inside a larger educational network, connecting scholarly study with research, tools, prerequisite learning, creative practice, and Verve N Veda.</p>
+          <p class="kicker" data-i18n-public data-i18n-domain="education">Academy Network</p>
+          <h2 data-i18n-public data-i18n-domain="education">Connected Learning Halls</h2>
+          <p data-i18n-public data-i18n-domain="education">One campus inside a larger educational network, connecting scholarly study with research, tools, prerequisite learning, creative practice, and Verve N Veda.</p>
         </div>
         <div class="network-strip">
-          <a class="network-card" href="https://vervenveda.com/"><strong>Verve N Veda</strong><span>Main network home</span></a>
-          <a class="network-card" href="https://vervenveda.com/Khaemenes_Academy.github.io/"><strong>Khaemenes Academy</strong><span>Educational network</span></a>
-          <a class="network-card" href="./Career/index.html"><strong>Career Portal</strong><span>Career assessment, mentoring, and skills</span></a>
-          <a class="network-card" href="https://vervenveda.com/proresource_hub.github.io/"><strong>ProResource Hub</strong><span>Technical and professional tools</span></a>
-          <a class="network-card" href="https://vervenveda.com/arcade.github.io/"><strong>Arcade</strong><span>Games, logic, and creative practice</span></a>
-          <a class="network-card" href="./Science/index.html"><strong>Science &amp; Discovery</strong><span>Scientific study and collegiate exploration</span></a>
+          <a class="network-card" href="https://vervenveda.com/"><strong>Verve N Veda</strong><span data-i18n-public data-i18n-domain="education">Main network home</span></a>
+          <a class="network-card" href="https://vervenveda.com/Khaemenes_Academy.github.io/"><strong>Khaemenes Academy</strong><span data-i18n-public data-i18n-domain="education">Educational network</span></a>
+          <a class="network-card" href="./Career/index.html"><strong data-i18n-public data-i18n-domain="education">Career Portal</strong><span>Career assessment, mentoring, and skills</span></a>
+          <a class="network-card" href="https://vervenveda.com/proresource_hub.github.io/"><strong>ProResource Hub</strong><span data-i18n-public data-i18n-domain="education">Technical and professional tools</span></a>
+          <a class="network-card" href="https://vervenveda.com/arcade.github.io/"><strong>Arcade</strong><span data-i18n-public data-i18n-domain="education">Games, logic, and creative practice</span></a>
+          <a class="network-card" href="./Science/index.html"><strong data-i18n-public data-i18n-domain="education">Science &amp; Discovery</strong><span data-i18n-public data-i18n-domain="education">Scientific study and collegiate exploration</span></a>
         </div>
       </div>
     </section>
 
     <section class="section final">
       <div class="section-inner">
-        <p class="kicker">Your Next Academic Chapter</p>
+        <p class="kicker" data-i18n-public data-i18n-domain="education">Your Next Academic Chapter</p>
         <h2>Khaemenes Higher Learning</h2>
         <p>Study beyond the requirement and build toward mastery through rigorous academics, research, practical tools, creativity, and independent scholarship.</p>
-        <div class="actions"><a class="btn btn-primary" href="./directory/">Browse Course Directory</a><a class="btn btn-bronze" href="https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/">Two-Year Certificate</a><a class="btn" href="./directory/collegiate/">Collegiate Academic Review</a><a class="btn" href="#departments">Enter the Campus</a><a class="btn btn-bronze" href="./Career/index.html">Career Portal</a><a class="btn" href="./courses/index.html">Mathematics Department</a></div>
+        <div class="actions"><a class="btn btn-primary" href="./directory/" data-i18n-public data-i18n-domain="navigation">Browse Course Directory</a><a class="btn btn-bronze" href="https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/" data-i18n-public data-i18n-domain="navigation">Two-Year Certificate</a><a class="btn" href="./directory/collegiate/" data-i18n-public data-i18n-domain="navigation">Collegiate Academic Review</a><a class="btn" href="#departments" data-i18n-public data-i18n-domain="navigation">Enter the Campus</a><a class="btn btn-bronze" href="./Career/index.html" data-i18n-public data-i18n-domain="navigation">Career Portal</a><a class="btn" href="./courses/index.html" data-i18n-public data-i18n-domain="navigation">Mathematics Department</a></div>
       </div>
     </section>
   </main>
@@ -846,7 +846,7 @@ footer{background:#243038!important;color:#fff8e9!important;text-align:center!im
 <script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
 <script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
 <script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>
-<script defer src="https://vervenveda.com/assets/vnv-language.js?v=20261108-cream-buttons" data-official-vnv-language="true"></script>
+<script defer src="https://vervenveda.com/assets/vnv-language.js?v=20261202-universal-rc5" data-official-vnv-language="true"></script>
 <script src="./assets/higher-learning-landing-class-tools-v1.js" defer data-higher-learning-class-tools="v1"></script>
 <script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.1" defer data-vnv-class-tools="higher-learning-landing"></script>
 <!-- The hero already has semantic h1/h2 headings; the legacy title-normalizer is not loaded on this campus. -->
